@@ -1,1 +1,63 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PC Builder Helper</h1>
+        <p>Build your dream gaming PC</p>
+    </header>
+
+    <main>
+        <section class="builder">
+            <h2>Choose your components</h2>
+
+            <div class="component">
+                <label for="cpu">Processor (CPU)</label>
+                <input id="cpu" placeholder="AMD Ryzen 7 9800X3D">
+            </div>
+
+            <div class="component">
+                <label for="gpu">Graphics Card (GPU)</label>
+                <input id="gpu" placeholder="NVIDIA RTX 5080">
+            </div>
+
+            <div class="component">
+                <label for="ram">Memory (RAM)</label>
+                <input id="ram" placeholder="32GB DDR5">
+            </div>
+
+            <div class="component">
+                <label for="storage">Storage (SSD)</label>
+                <input id="storage" placeholder="1TB NVMe SSD">
+            </div>
+
+            <div class="component">
+                <label for="price">Total price (€)</label>
+                <input id="price" type="number" min="0" placeholder="1500">
+            </div>
+
+            <button id="saveBuild">Save my build</button>
+        </section>
+
+        <section class="summary">
+            <h2>Your PC Build</h2>
+            <div id="buildList">Your components will appear here.</div>
+            <button id="clearBuild">Clear build</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>PC Builder Helper © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
